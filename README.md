@@ -1,6 +1,6 @@
 # 🏀 NBA Player Salary Prediction
 
-**[▶ Live demo](https://YOUR-APP-NAME.streamlit.app)** · Streamlit app + full notebook
+**[▶ Live demo](https://nba-salary-model.streamlit.app/)** · Streamlit app + full notebook
 
 Predicts NBA player salaries (2010–2025) from box-score stats, career stage and previous-season
 stats. Five regressors were compared (CatBoost, XGBoost, LightGBM, Random Forest, ElasticNet,
